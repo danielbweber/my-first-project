@@ -4,7 +4,7 @@ Dec 17, 2026 · @DanielBWeber
 
 ## Summary
 
-The Used Book Sale Estimator predicts whether a second-hand book is worth listing online and what price to ask. It learns from earlier listings of similar books. Building AI course project.
+The Used Book Sale Estimator predicts whether a second-hand book is worth listing online and what price to ask. It learns from earlier listings of similar books. 
 
 ## Background
 
@@ -49,7 +49,7 @@ The data would come from the seller’s own sales history, book metadata from op
 
 ## What next?
 
-A first test could use a spreadsheet of a few hundred past listings and compare the predictions with what actually sold. Later steps could be a phone app with barcode scanning and automatic bundle suggestions. This needs some programming skills and, above all, more sales data.
+A first test could use a spreadsheet of a few hundred past listings and compare the predictions with what actually sold. Later steps could be a phone app with barcode scanning and automatic bundle suggestions. This needs some programming skills and, above all, more sales data. The text was drafted with help from Claude, an AI assistant by Anthropic.
 
 ## Acknowledgments
 
